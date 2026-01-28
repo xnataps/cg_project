@@ -1,0 +1,215 @@
+<!DOCTYPE HTML>
+<!--
+	Massively by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>MUHOMOR</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="https://cdn.knightlab.com/libs/juxtapose/latest/css/juxtapose.css">
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<!-- Make Juxtapose fit Massively grid -->
+		<style>
+			.juxtapose {
+				width: 100% !important;
+				max-width: 100%;
+				margin: 0;
+			}
+			.juxtapose .jx-slider {
+				width: 100% !important;
+			}
+		</style>
+	</head>
+
+	<body class="is-preload">
+
+		<!-- Wrapper -->
+		<div id="wrapper" class="fade-in">
+
+			<!-- Intro -->
+			<div id="intro">
+				<h1>Muhomor</h1>
+				<p>By Natalia Posnova</p>
+				<ul class="actions">
+					<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
+				</ul>
+			</div>
+
+			<!-- Header -->
+			<header id="header">
+			</header>
+
+			<!-- Nav -->
+			<nav id="nav">
+				<ul class="links">
+					<li class="active"><a href="index.html">Home</a></li>
+					<li><a href="story.html">Story</a></li>
+					<li><a href="statistics.html">Statistics</a></li>
+				</ul>
+				
+			</nav>
+
+			<!-- Main -->
+			<div id="main">
+
+				<!-- Featured Post -->
+				<article class="post featured">
+					<header class="major">
+						<h2>A small forest story</h2>
+					</header>
+					<a href="#" class="image main"><img src="images/render.jpg" alt="" /></a>
+					<ul class="actions special">
+						<li><a href="story.html" class="button large">Full Story</a></li>
+					</ul>
+				</article>
+
+				<article class="post featured">
+					<header class="major">
+						<h2>Implemented features</h2>
+					</header>
+				</article>
+				
+				<!-- Posts -->
+				<section class="posts">
+					
+					<article>
+						<header>
+							<span class="date">Alpha Masking</span>
+							<h2><a href="#">Before / After</a></h2>
+						</header>
+
+						<!-- Juxtapose block -->
+						<div class="juxtapose"
+							 data-startingposition="50%"
+							 data-mode="horizontal"
+							 data-interaction="hover">
+							<img src="images/no_alpha.jpg"  alt="Without">
+							<img src="images/alpha.jpg"  alt="With">
+						</div>
+
+						<p>Alpha masking cuts out geometry using an alpha texture (leaves, thin details) so silhouettes become clean and physically plausible</p>
+					</article>
+
+					<article>
+						<header>
+							<span class="date">Clearcoat Material</span>
+							<h2><a href="#">Before / After</a></h2>
+						</header>
+
+						<!-- Juxtapose block -->
+						<div class="juxtapose"
+							 data-startingposition="50%"
+							 data-mode="horizontal"
+							 data-interaction="hover">
+							<img src="images/noclaer.jpg"  alt="Without">
+							<img src="images/clearcoat90909.jpg"  alt="With">
+						</div>
+
+						<p>Implementing clearcoat as an additional specular layer on top of the base BSDF.
+						A separate Fresnel controlled lobe was evaluated and combined with the underlying material while preserving energy conservation.</p>
+					</article>
+
+					<article>
+						<header>
+							<span class="date">Normal Mapping</span>
+							<h2><a href="#">Before / After</a></h2>
+						</header>
+
+						<!-- Juxtapose block -->
+						<div class="juxtapose"
+							 data-startingposition="50%"
+							 data-mode="horizontal"
+							 data-interaction="hover">
+							<img src="images/no_normal.jpg"  alt="Without">
+							<img src="images/normal.jpg"  alt="With">
+						</div>
+
+						<p>Implementing normal map by transforming normals from tangent space to world space. The resulting shading normal modifies lighting response without changing the actual geometry.</p>
+					</article>
+					<article>
+						<header>
+							<span class="date">Improved Environment Sampling</span>
+							<h2><a href="#">Before / After</a></h2>
+						</header>
+
+						<!-- Juxtapose block -->
+						<div class="juxtapose"
+							 data-startingposition="50%"
+							 data-mode="horizontal"
+							 data-interaction="hover">
+							<img src="images/noenv.jpg"  alt="Without">
+							<img src="images/envmap.jpg"  alt="With">
+						</div>
+
+						<p>Implementing Improved environment sampling using importance sampling of the HDR map. A luminance weighted CDF is used to sample bright regions more frequently, reducing noise and improving convergence.</p>
+					</article>
+
+					<article>
+						<header>
+							<span class="date">Iridescence</span>
+							<h2><a href="#">Before / After</a></h2>
+						</header>
+
+						<!-- Juxtapose block -->
+						<div class="juxtapose"
+							 data-startingposition="50%"
+							 data-mode="horizontal"
+							 data-interaction="hover">
+							<img src="images/no_ir.jpg"  alt="Without">
+							<img src="images/ir.jpg"  alt="With">
+						</div>
+
+						<p>Imlementing Iridescence by computing Airy reflectance for RGB wavelengths based on view angle and film thickness, resulting in the characteristic rainbow-like gradients.</p>
+					</article>
+
+						<article>
+						<header>
+							<span class="date">Image Denoising</span>
+							<h2><a href="#">Before / After</a></h2>
+						</header>
+
+						<!-- Juxtapose block -->
+						<div class="juxtapose"
+							 data-startingposition="50%"
+							 data-mode="horizontal"
+							 data-interaction="hover">
+							<img src="images/noisyf.jpg"  alt="Without">
+							<img src="images/final.jpg"  alt="With">
+						</div>
+
+						<p>Implementing Image denoising as a post-process using Intel Open Image Denoise (OIDN). It reduces Monte Carlo noise in the final render while preserving edges and important details, making low-sample renders look more clean.</p>
+					</article>
+
+				</section>
+			</div>
+
+			<!-- Footer -->
+			<footer id="footer"></footer>
+
+			<!-- Copyright -->
+			<div id="copyright">
+				<ul><li>&copy; CG Project</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
+			</div>
+
+		</div>
+
+		<!-- Scripts -->
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/jquery.scrolly.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+
+		<!-- Juxtapose JS (must be after the DOM) -->
+		<script src="https://cdn.knightlab.com/libs/juxtapose/latest/js/juxtapose.min.js"></script>
+
+	</body>
+</html>
